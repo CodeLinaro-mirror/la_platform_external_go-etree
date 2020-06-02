@@ -1,0 +1,9 @@
+bootstrap_go_package {
+    name: "go-etree",
+    pkgPath: "github.com/beevik/etree",
+    srcs: [
+        "etree.go",
+        "helpers.go",
+        "path.go",
+    ],
+}
