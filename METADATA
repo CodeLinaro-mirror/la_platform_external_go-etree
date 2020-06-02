@@ -1,0 +1,20 @@
+name: "go-etree"
+description:
+    "The etree package is a lightweight, pure go package that expresses XML in "
+    "the form of an element tree. Its design was inspired by the Python "
+    "ElementTree module."
+
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://github.com/beevik/etree"
+  }
+  url {
+    type: GIT
+    value: "https://github.com/beevik/etree.git"
+  }
+  version: "v1.1.0"
+  last_upgrade_date { year: 2020 month: 2 day: 22 }
+  license_type: NOTICE
+}
+
